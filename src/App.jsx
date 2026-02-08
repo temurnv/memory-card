@@ -36,14 +36,6 @@ const App = () => {
     if(storedBest) setBestScore(Number(storedBest));
   }, []);
 
-  useEffect(() => {
-    if(score > bestScore) {
-      setBestScore(score);
-      localStorage.setItem("bestScore", bestScore);
-    }
-    
-  }, [bestScore, score]);
-
 
 
 
